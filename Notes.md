@@ -11,6 +11,14 @@
 5. This makes it a very simple and [telnet](https://en.wikipedia.org/wiki/Telnet) friendly protocol.
 6. The request consisted of a single line, the GET method, and the path of the requested document.
 7. The response will be a simple and single hypertext document.
+8. Features of HTTP 0.9:
+   
+   1. Client-server, request-response protocol.
+   2. Designed to transfer hypertext documents(HTML).
+   3. The connection between the client and server is closed after every response.
+
+## HTTP 1.0
+ 
 
 
 
