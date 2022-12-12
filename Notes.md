@@ -17,7 +17,12 @@
    2. Designed to transfer hypertext documents(HTML).
    3. The connection between the client and server is closed after every response.
 
-## HTTP 1.0
+# HTTP 1.0
+
+1. From 1991 to 1995, there was a rapid evolution of HTML, and the emergence of web browsers also started.
+2. The first popular browser NCSA Mosiac was also born.
+3. Then Netscape released the Netscape Navigator 1.0 in 1994.
+
  
 
 
