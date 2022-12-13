@@ -22,7 +22,7 @@
 1. From 1991 to 1995, there was a rapid evolution of HTML, and the emergence of web browsers also started.
 2. The first popular browser NCSA Mosiac was also born.
 3. Then Netscape released the Netscape Navigator 1.0 in 1994.
-4. Now we needed a protocol that could serve more than just hypertext documents, provide richer metadata about the request and responses, enable [content navigation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation).
+4. Now we needed a protocol that could serve more than just hypertext documents, provide richer metadata about the request and responses, enable [content negotiation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation).
 
 The new changes included the following:
 1. Request line had HTTP version number followed by the request headers.
