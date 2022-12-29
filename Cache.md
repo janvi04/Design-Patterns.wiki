@@ -30,7 +30,5 @@ Cache though expensive, and less in size is quite useful for the quick retrieval
 NOTES:
 1. The idea of cache memory was developed by Maurice Wilkes in 1965.
 2. There are multiple types of cache -  hardware(CPU caches, GPU caches), software(web cache).
-3. 
-
 
 
