@@ -34,7 +34,13 @@ SHA Algorithms like SHA-11, SHA-256
 SHA-1
 SHA-1 or Secure Hash Algorithm 1 is a cryptographic hash function that takes an input and produces a 160-bit (20-byte) hash value. This hash value is known as a message digest. This message digest is usually then rendered as a hexadecimal number which is 40 digits long.
 
+2. String Matching Algorithms: Rabin Karp 
+The Rabin Karp algorithm matches the hash value of the pattern with the hash value of the current substring of text, and if the hash values match then only it starts matching individual characters. So Rabin Karp algorithm needs to calculate hash values for the following strings.
 
+1. Pattern itself
+2. All the substrings of the text of length m
 
+It uses a [rolling hash](https://en.wikipedia.org/wiki/Rolling_hash) to quickly filter out positions of the text that cannot match the pattern, and then checks for a match at the remaining positions.
 
-
+3. Data Integrity 
+Hashing checks for data integrity. It gives the user assurance that no data has been modified and the data is correct. It also assures the user that the data is original.
