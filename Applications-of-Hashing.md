@@ -3,19 +3,33 @@
 There are multiple real-world applications of hashing like:
 
 1. In Cryptography algorithms
-2. In String matching algorithm like Rabin Krap algorithm
+2. In String matching algorithms like the Rabin Krap algorithm
 3. In Compiler operations
 
 ### Cryptography Algorithms
 Hashing simply transforms plain text into a special text using a hashing algorithm or a hash function.
+
+Hashing enables people to get data authorization without knowing the content on the data. We use hashing algorithms and databases to store passwords. Passwords The following hashing algorithms are available:
+1. MD5
+2. SHA Algorithmsare saved in the form of a hash value or a hash password rather than as plaintext. The hash value makes the data more secure.
+
+The main purpose of hashing here is:
+
+1. To verify data integrity.
+2. Authentication.
+3. To store sensitive data. 
+
 The following hashing algorithms are available:
 1. MD5
 2. SHA Algorithms
 
+MD5 Algorithm:
 
+An MD5 hash is created by taking a string of any length and encoding it into a 128-bit fingerprint. Encoding the same string using the MD5 algorithm will always result in the same 128-bit hash output. MD5 hashes are commonly used with smaller strings when storing passwords, credit card numbers, or other sensitive data in databases such as the popular MySQL.
 
- 
+MD5 hashes are also used to ensure the data integrity of files. Because the MD5 hash algorithm always produces the same output for the same given input, users can compare a hash of the source file with a newly created hash of the destination file to check that it is intact and unmodified.
 
+SHA Algorithms like SHA1, SHA256
 
 
 
