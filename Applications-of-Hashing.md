@@ -2,9 +2,9 @@
 
 There are multiple real-world applications of hashing like:
 
-1. In Cryptography algorithms
+1. In Cryptography algorithms for verification purposes
 2. In String matching algorithms like the Rabin Krap algorithm
-3. In Compiler operations
+3. Data Integrity
 
 ### Cryptography Algorithms
 Hashing simply transforms plain text into a special text using a hashing algorithm or a hash function.
