@@ -29,7 +29,10 @@ An MD5 hash is created by taking a string of any length and encoding it into a 1
 
 MD5 hashes are also used to ensure the data integrity of files. Because the MD5 hash algorithm always produces the same output for the same given input, users can compare a hash of the source file with a newly created hash of the destination file to check that it is intact and unmodified.
 
-SHA Algorithms like SHA1, SHA256
+SHA Algorithms like SHA-11, SHA-256
+
+SHA-1
+SHA-1 or Secure Hash Algorithm 1 is a cryptographic hash function that takes an input and produces a 160-bit (20-byte) hash value. This hash value is known as a message digest. This message digest is usually then rendered as a hexadecimal number which is 40 digits long.
 
 
 
