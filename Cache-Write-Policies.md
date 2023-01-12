@@ -24,6 +24,7 @@ Besides write-back having more difficult implementation, it’s possible to enco
 
 
 ### Outcome
+Based on different use case we choose the cache write strategy.
 
 
  
