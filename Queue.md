@@ -48,6 +48,7 @@ Copenhagen Telephone Exchange wanted to improve its company processes.
 If we pop some item from the front and then rear reach to the capacity of the queue and although there are empty spaces before front means the stack is not full but as per the condition in isFull() function, it will show that the stack is full then. 
 
 - Circular Queue
+
 In a circular queue, the number of elements you can store is only as much as the queue length, you have to know the maximum size beforehand.
 
 ### Outcome
