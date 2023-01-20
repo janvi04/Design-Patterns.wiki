@@ -35,7 +35,9 @@ Example
    =2
 
 1. Input stream =1,3,2,1,2,3,4,3,1,2,3,1
-2. `h(x)=6x + 1 mod 5
+
+2. h(x)=6x + 1 mod 5
+
 h(1)=2
 
 h(3)=4
@@ -59,10 +61,10 @@ h(2)=3
 h(3)=3
 
 h(1)=2
-`
+
 
 3. Binary representation
-`
+
 h(1)=2=010
 
 h(3)=4=100
@@ -86,7 +88,7 @@ h(2)=3=011
 h(3)=3=011
 
 h(1)=2=010
-`
+
 
 The highest number of trailing zeros is 2.
 
